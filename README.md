@@ -1,0 +1,2 @@
+# ZINX
+A minimal project
